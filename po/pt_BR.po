@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: activitytracker.cwayne18\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-19 03:59+0000\n"
-"PO-Revision-Date: 2026-08-17 04:51+0000\n"
-"Last-Translator: Bigode Bugado <futebolista596@gmail.com>\n"
+"PO-Revision-Date: 2026-12-02 22:51+0000\n"
+"Last-Translator: Mateus Liberale Gomes "
+"<sergiogomes209403@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "ubports/activitytracker/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #: ../qml/About.qml:13 ../qml/Settings.qml:20
 msgid "About"
@@ -58,7 +59,7 @@ msgstr "Apoie o Weblate"
 
 #: ../qml/About.qml:160
 msgid "Donate me a coffee"
-msgstr ""
+msgstr "Pague-me um café"
 
 #: ../qml/ActivityDialog.qml:16
 msgid "Name"
@@ -200,11 +201,11 @@ msgstr "Inserir"
 
 #: ../qml/Settings.qml:224
 msgid "Clear API key"
-msgstr ""
+msgstr "Limpar a chave API"
 
 #: ../qml/Settings.qml:242
 msgid "API key required for other map types"
-msgstr ""
+msgstr "Uma chave API é necessária para outro mapa de tipos"
 
 #: ../qml/Settings.qml:242
 msgid "Select map type:"
@@ -212,19 +213,19 @@ msgstr "Selecione o tipo de mapa"
 
 #: ../qml/Settings.qml:244
 msgid "OSM Scout Server offline map"
-msgstr ""
+msgstr "Mapa offline do OSM Scout Server"
 
 #: ../qml/Settings.qml:245
 msgid "Thunderforest cycle map"
-msgstr ""
+msgstr "Mapa de ciclo da Thunderforest"
 
 #: ../qml/Settings.qml:246
 msgid "Thunderforest landscape map"
-msgstr ""
+msgstr "Mapa da paisagem da Thunderforest"
 
 #: ../qml/Settings.qml:247
 msgid "Thunderforest outdoors map"
-msgstr ""
+msgstr "Mapa ao ar livre da Thunderforest"
 
 #: ../qml/Settings.qml:248
 msgid "Thunderforest transport map"
