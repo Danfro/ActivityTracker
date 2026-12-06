@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: activitytracker.cwayne18\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-19 03:59+0000\n"
-"PO-Revision-Date: 2024-05-29 19:19+0000\n"
-"Last-Translator: Ali Beyaz <alipolatbeyaz@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 20:51+0000\n"
+"Last-Translator: Soleil <xsoleils@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/ubports/"
 "activitytracker/tr/>\n"
 "Language: tr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.6-dev\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #: ../qml/About.qml:13 ../qml/Settings.qml:20
 msgid "About"
@@ -34,13 +34,13 @@ msgstr "Sürüm %1"
 #: ../qml/About.qml:97
 msgid "Released under the terms of the GNU GPL v3.<br>Source code available on"
 msgstr ""
-"GNU GPL v3 koşulları altında piyasaya sürüldü. <br> kaynak kodu "
-"kullanılabilir"
+"GNU GPL v3 koşulları altında yayımlandı.<br>Kaynak koduna şu adresten "
+"ulaşılabilir"
 
 #: ../qml/About.qml:106
 msgid "Part of the icons is made by %1 from %2 is licensed by %3"
 msgstr ""
-"Simgelerin bir bölümü %2 öğesinden%1 tarafından yapılır ve %3 tarafından "
+"Simgelerin bir bölümü %2 öğesinden %1 tarafından yapılır ve %3 tarafından "
 "lisanslanmıştır"
 
 #. TRANSLATORS: %1 is the name of the author of the icons, %2 is the project name. args from %3 to %7 are icon name while %8 to %12 are original authors names
@@ -48,19 +48,23 @@ msgstr ""
 msgid ""
 "Thanks to %1 for the icons based on:<br>%3 by %8 from %2,<br>%4 by %9 from "
 "%2,<br>%5 by %10 from %2,<br>%6 by %11 from %2,<br>%7 by %12 from %2"
-msgstr "Onun sayesınde"
+msgstr ""
+"Şu simgeleri temel alan çalışmaları için %1 adlı kişiye teşekkürler:<br>%2 "
+"projesinden %8 tarafından yapılan %3,<br>%2 projesinden %9 tarafından "
+"yapılan %4,<br>%2 projesinden %10 tarafından yapılan %5,<br>%2 projesinden "
+"%11 tarafından yapılan %6,<br>%2 projesinden %12 tarafından yapılan %7"
 
 #: ../qml/About.qml:140
 msgid "Translate this app on Weblate!"
-msgstr "Weblate bu uygulamayı çevir!"
+msgstr "Bu uygulamayı Weblate'de çevir!"
 
 #: ../qml/About.qml:150
 msgid "Support Weblate"
-msgstr "Weblate Destek"
+msgstr "Weblate'i destekleyin"
 
 #: ../qml/About.qml:160
 msgid "Donate me a coffee"
-msgstr ""
+msgstr "Bana bir kahve ısmarla"
 
 #: ../qml/ActivityDialog.qml:16
 msgid "Name"
